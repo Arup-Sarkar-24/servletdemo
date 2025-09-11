@@ -24,7 +24,6 @@
     <div class="container">
         <h2>Registered Persons</h2>
 
-        <!-- Add Button -->
         <a href="registration.jsp" class="add-btn">➕ Add Person</a>
 
         <%
@@ -55,7 +54,7 @@
                 <td><%= p.getGender() %></td>
                 <td class="actions">
                     <a href="update.jsp?sl=<%= p.getSl() %>" class="edit">✏️</a>
-                    <a href="DeletePersonServlet?sl=<%= p.getSl() %>" class="delete" onclick="return confirm('Are you sure to delete this record?');">🗑️</a>
+                    <a href="DeletePersonServlet?sl=<%= p.getSl() %>" class="delete" onclick="return confirm('Are you sure to delete this record?');">🗑️</a>     
                 </td>
             </tr>
             <% } %>
